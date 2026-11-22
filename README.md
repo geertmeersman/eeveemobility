@@ -82,7 +82,7 @@ A Home Assistant integration to monitor your [Eevee Mobility](https://eeveemobil
   - [Features](#features)
   - [Table of contents](#table-of-contents)
   - [Installation](#installation)
-    - [Using HACS (recommended)](#using-hacs-recommended)
+    - [Using the Home Assistant Marketplace (recommended)](#using-the-home-assistant-marketplace-recommended)
     - [Manual](#manual)
   - [Contributions are welcome!](#contributions-are-welcome)
   - [Troubleshooting](#troubleshooting)
