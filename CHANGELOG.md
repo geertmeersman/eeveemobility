@@ -1,5 +1,21 @@
 # Changelog
 
+## [v1.0.4](https://github.com/geertmeersman/eeveemobility/tree/v1.0.4) (2026-12-08)
+
+[Full Changelog](https://github.com/geertmeersman/eeveemobility/compare/v1.0.3...v1.0.4)
+
+**Merged pull requests:**
+
+- fix: replace deprecated UNDEFINED with Undefined from homeassistant.helpers.typing [\#218](https://github.com/geertmeersman/eeveemobility/pull/218) ([geertmeersman](https://github.com/geertmeersman))
+- ci: combine PR workflows into single pr.yml [\#217](https://github.com/geertmeersman/eeveemobility/pull/217) ([geertmeersman](https://github.com/geertmeersman))
+- chore: remove redundant DISCORD\_WEBHOOK from step-level env [\#216](https://github.com/geertmeersman/eeveemobility/pull/216) ([geertmeersman](https://github.com/geertmeersman))
+- fix: use env var for Discord webhook conditional [\#215](https://github.com/geertmeersman/eeveemobility/pull/215) ([geertmeersman](https://github.com/geertmeersman))
+- chore: remove Discord references from README [\#214](https://github.com/geertmeersman/eeveemobility/pull/214) ([geertmeersman](https://github.com/geertmeersman))
+- chore: skip Discord notification if webhook secret is not set [\#213](https://github.com/geertmeersman/eeveemobility/pull/213) ([geertmeersman](https://github.com/geertmeersman))
+- fix: add maintainer badges and full changelog link to release template [\#212](https://github.com/geertmeersman/eeveemobility/pull/212) ([geertmeersman](https://github.com/geertmeersman))
+- fix: get version from draft release instead of semver-action [\#211](https://github.com/geertmeersman/eeveemobility/pull/211) ([geertmeersman](https://github.com/geertmeersman))
+- Add local brand assets [\#196](https://github.com/geertmeersman/eeveemobility/pull/196) ([frenck](https://github.com/frenck))
+
 ## [v1.0.3](https://github.com/geertmeersman/eeveemobility/tree/v1.0.3) (2026-10-23)
 
 [Full Changelog](https://github.com/geertmeersman/eeveemobility/compare/v1.0.2...v1.0.3)
