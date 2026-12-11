@@ -76,9 +76,8 @@ A Home Assistant integration to monitor your [Eevee Mobility](https://eeveemobil
   - [Installation](#installation)
     - [Using the Home Assistant Marketplace (recommended)](#using-the-home-assistant-marketplace-recommended)
     - [Manual](#manual)
-  - [Contributions are welcome!](#contributions-are-welcome)
+  - [Contributions](#contributions)
   - [Troubleshooting](#troubleshooting)
-  - [Screenshots](#screenshots)
 
 ## Installation
 
@@ -115,4 +114,6 @@ Contributions are welcome! Please read the [Contribution Guidelines](CONTRIBUTIN
 
 ---
 
-## Screenshots
+## License
+
+[MIT](LICENSE) © [Geert Meersman](https://github.com/geertmeersman)
