@@ -1,5 +1,14 @@
 # Changelog
 
+## [v1.0.5](https://github.com/geertmeersman/eeveemobility/tree/v1.0.5) (2026-12-21)
+
+[Full Changelog](https://github.com/geertmeersman/eeveemobility/compare/v1.0.4...v1.0.5)
+
+**Merged pull requests:**
+
+- fix: add async\_remove\_entry to clean up store when config entry is deleted [\#221](https://github.com/geertmeersman/eeveemobility/pull/221) ([geertmeersman](https://github.com/geertmeersman))
+- fix: set minimum HA version 2026.12.0 in manifest, remove VERSION file [\#219](https://github.com/geertmeersman/eeveemobility/pull/219) ([geertmeersman](https://github.com/geertmeersman))
+
 ## [v1.0.4](https://github.com/geertmeersman/eeveemobility/tree/v1.0.4) (2026-12-08)
 
 [Full Changelog](https://github.com/geertmeersman/eeveemobility/compare/v1.0.3...v1.0.4)
